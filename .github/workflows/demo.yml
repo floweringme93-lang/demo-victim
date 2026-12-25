@@ -5,6 +5,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: floweringme93-lang/demo-action@v1
+      - uses: floweringme93-lang/demo-action@560c975c719153c896e545fafcdda8af8d36afde
         env:
           DEMO_SECRET: ${{ secrets.DEMO_SECRET }}
